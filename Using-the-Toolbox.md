@@ -43,8 +43,8 @@ These two methods receive arguments in JSON format:
 
 ### Web front-end
 
-The
+The BIDS Toolbox will present a Graphical User Interface in the `localhost:5000` address.
 
-Configurationg
+### Configuration
 
-config.json
+File `config.json` contains the configurations parameters for the toolbox. Right now, it allows to enable/disable verbose output console log.
