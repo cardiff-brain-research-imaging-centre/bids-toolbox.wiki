@@ -5,7 +5,7 @@ We provide two ways of using the BIDS Toolbox, via RESTful query or using a web 
 The following POST methods are provided:
 
 + createBids(): create a BIDS dataset from a set of DICOM images.
-+ updateBids(): appends new scans to an existing BIDS dataset created by createBids().
++ updateBids(): appends new image files and metadata to an existing BIDS dataset created by createBids().
 
 These two methods receive arguments in JSON format:
 
