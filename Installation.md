@@ -1,6 +1,6 @@
 There are two ways to get the BIDS Toolbox running, manually or using Docker.
 
-## Manual installation
+### Manual installation
 
 In order to install manually
 
