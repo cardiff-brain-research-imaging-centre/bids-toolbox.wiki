@@ -1,4 +1,6 @@
-There are two ways to get the BIDS Toolbox running, manually or using Docker. This software uses parts of [bidskit](https://github.com/jmtyszka/bidskit).
+There are two ways to get the BIDS Toolbox running, manually or using Docker. Please, select the way that better suits your software environment.
+
+This software uses parts of [bidskit](https://github.com/jmtyszka/bidskit).
 
 ### Manual installation
 
@@ -13,6 +15,6 @@ Third, clone the repository and type the following from the parent directory: `p
 
 We provide a Dockerfile for users to build and run the BIDS Toolbox. 
 
-Grab the Dockerfile from the Docker folder in the repository and run the following to build the container image: `docker build -t bids-toolbox <PATH-TO-DOCKERFILE`
+Grab the Dockerfile from the Docker folder in the repository and run the following to build the container image: `docker build -t bids-toolbox <PATH-TO-DOCKERFILE>`
 
 Then type the following to get the BIDS Toolbox running: `docker run -p 5000:5000 bids-toolbox`
