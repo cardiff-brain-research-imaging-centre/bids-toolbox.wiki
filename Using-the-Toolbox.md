@@ -45,6 +45,8 @@ These two methods receive arguments in JSON format:
 
 The BIDS Toolbox will present a Graphical User Interface in the `localhost:5000` address.
 
+![Screenshot of createBids function in Web GUI](https://raw.githubusercontent.com/ulopeznovoa/bids-toolbox/master/gui/gui_screenshot.png)
+
 ### Configuration
 
 File `config.json` contains the configurations parameters for the toolbox. Right now, it allows to enable/disable verbose output console log.
