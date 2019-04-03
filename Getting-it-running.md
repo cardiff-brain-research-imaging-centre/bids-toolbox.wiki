@@ -5,7 +5,7 @@ This software uses parts of [bidskit](https://github.com/jmtyszka/bidskit).
 ### Manual installation
 
 First, install the required Python dependencies: Flask, PyDicom and Numpy. These can be installed using pip as
-`pip install flask flask-restful pydicom numpy`
+`pip install -r requirements.txt`
 
 Second, install Dcm2Niix. We recommend getting the latest version from the official repository: https://github.com/rordenlab/dcm2niix
 
